@@ -1,0 +1,6 @@
+{
+  "name": "Pankaj Kushwaha Portfolio",
+  "description": "Premium IoT & Embedded Systems Portfolio of Pankaj Kushwaha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
